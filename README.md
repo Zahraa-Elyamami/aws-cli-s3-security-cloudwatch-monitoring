@@ -1,7 +1,7 @@
 # AWS CLI S3 Security, Versioning Recovery & CloudWatch Incident Alerting
 
 ## Architecture Diagram
-![S3 CLI & CloudWatch Incident Architecture](0-s3-cloudwatch-architecture.png)
+![S3 CLI & CloudWatch Incident Architecture](0-s3-cloudwatch-architecture.jpg)
 
 ## Overview
 Cloud Support operations require managing storage securely from the Linux command line and responding proactively to infrastructure incidents before users are impacted. This project implements two core operational workflows in `us-west-2` (Oregon):
